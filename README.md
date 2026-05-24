@@ -27,4 +27,7 @@ The application allows users to continuously monitor ping response times for pre
 
 **What is new in Version 2.4: Added a ping graph and a slider for setting the ping interval.**
 
+🚀 **New in Version 2.8: Added Start/Stop-Button for Log-File - Better Performance** 🚀
+
+
 The .zip Contains the file PingMonitor.exe. No administrator rights required.
