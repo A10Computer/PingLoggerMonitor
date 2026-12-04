@@ -6,7 +6,6 @@
 
 Kleines Windows-Tool, das laufend Pings zu einem Ziel misst, als Graph anzeigt und auf Wunsch in eine CSV-Datei schreibt. Gedacht für alle, die Aussetzer ihrer Leitung nachweisen wollen.
 
-![Ping Logger Monitor Screenshoot](docs/screenshot-dunkel.png)
 
 ## Deutsch
 
