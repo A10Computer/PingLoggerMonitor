@@ -23,6 +23,8 @@ Nutzung auf eigene Gefahr!
 
 **Tool-Seite und Download:** https://alpha10.de/tools/ping-log-monitor-tool.php
 
+![PingLogger Dunkel](screenshot-dunkel.png)
+
 
 ## English
 
