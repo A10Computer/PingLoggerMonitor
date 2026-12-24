@@ -18,7 +18,11 @@ Das Log legt pro Tag eine CSV an (Standard: Desktop), der Report-Button speicher
 Das Programm schickt nur Pings, DNS- und Traceroute-Anfragen an die gewählten Ziele. Logs und Berichte bleiben auf dem PC.
 
 
-**Lizenz:** Freeware für Privatpersonen, gemeinnützige Vereine und Schulen. Kommerzielle Nutzung nur mit schriftlicher Genehmigung, Anfrage über [alpha10.de](https://alpha10.de). Weitergabe nur unverändert und kostenlos, Details in [LICENSE.txt](LICENSE.txt). Nutzung auf eigene Gefahr.
+**Lizenz:** Freeware für Privatpersonen, gemeinnützige Vereine und Schulen. Kommerzielle Nutzung nur mit schriftlicher Genehmigung, Anfrage über [alpha10.de](https://alpha10.de).
+Nutzung auf eigene Gefahr!
+
+**Tool-Seite und Download:** https://alpha10.de/tools/ping-log-monitor-tool.php
+
 
 ## English
 
@@ -30,8 +34,11 @@ The log writes one CSV per day (desktop by default), and the Report button saves
 
 The program only sends pings, DNS and traceroute requests to the targets you choose. Logs and reports stay on your PC.
 
-**License:** Freeware for private individuals, non-profit associations and schools. Commercial use only with written permission, request via [alpha10.de](https://alpha10.de). May only be passed on unchanged and free of charge, see [LICENSE.txt](LICENSE.txt). Use at your own risk.
+**License:** Freeware for private individuals, non-profit associations and schools. Commercial use only with written permission, request via [alpha10.de](https://alpha10.de). May only be passed on unchanged and free of charge! Use at your own risk!
+
+
+**Tool-Website und Download:** https://alpha10.de/tools/ping-log-monitor-tool.php
 
 ---
 
-© 2026 [alpha10.de](https://alpha10.de) · [Ko-fi](https://ko-fi.com/alpha10)
+© 2026 [alpha10.de](https://alpha10.de)
